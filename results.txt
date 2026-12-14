@@ -1,0 +1,14 @@
+Combined matrix M:
+ [[ 1.414214  0.353553  0.918559]
+ [ 0.        0.866025 -0.75    ]]
+Screen coordinate matrix:
+ [[ 0.        1.414214  1.767767  0.353553  0.918559  2.332772  2.686326
+   1.272112]
+ [ 0.        0.        0.866025  0.866025 -0.75     -0.75      0.116025
+   0.116025]]
+V7 screen coordinates: [2.686326 0.116025]
+M @ kernel vector: [-0.  0.]
+Rank: 2
+Nullity: 1
+V7 with reversed rotation order: [2.474874 1.042802]
+Saved figures in figures/
