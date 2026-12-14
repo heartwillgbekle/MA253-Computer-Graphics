@@ -1,6 +1,6 @@
 # Computer Graphics: Using Matrix Transformations and Orthogonal Projections to Display 3D Objects on 2D Screens
 
-Supplementary computational materials for Heartwill Gbekle's MA 253 individual bonus project, Colby College, December 2026.
+Supplementary computational materials for MA 253 project.
 
 ## Contents
 - `computer_graphics.py`: complete matrix-based implementation and numerical verification.
@@ -28,4 +28,4 @@ The unit cube has eight vertices and twelve edges. The script applies scaling by
 - H. Anton and C. Rorres, *Elementary Linear Algebra: Applications Version*, section 10.9, “Computer Graphics,” pp. 595–600, 602.
 - O. Bretscher, *Linear Algebra with Applications*, section 2.2, “Linear Transformations in Geometry,” p. 65.
 
-The cube, chosen transformation parameters and calculations adapt the textbook methodology. The implementation was developed with ChatGPT assistance; the mathematical report should explain and verify the results independently. Edition and publication-year details should be confirmed against the course textbooks. Textbook excerpts are not redistributed in this package.
+The cube, chosen transformation parameters and calculations adapt the textbook methodology.
